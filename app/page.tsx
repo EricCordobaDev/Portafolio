@@ -89,7 +89,7 @@ export default function PortfolioV2() {
                description: "Desarrollo de chatbots inteligentes durante las prácticas en Somontano Social, implementando IA para automatizar respuestas.",
                technologies: ["Next.js", "Tailwind CSS", "React", "JavaScript"],
                image: "/sonam.png",
-               github: "#",
+               github: "https://github.com/EricCordobaDev/Sonam-WebSite",
                demo: "https://sonam-web.vercel.app/",
           },
           {
@@ -97,7 +97,7 @@ export default function PortfolioV2() {
                description: "Aplicación web para gestión y monitoreo de sistemas energéticos, desarrollada durante prácticas en Alumbra Energía.",
                technologies: ["Next.js", "Tailwind CSS", "React", "JavaScript"],
                image: "/el cacao.png",
-               github: "#",
+               github: "https://github.com/EricCordobaDev/El-caco-Restaurante",
                demo: "https://elcacaomonzon.vercel.app/",
           },
      ]

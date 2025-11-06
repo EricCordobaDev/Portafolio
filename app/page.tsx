@@ -132,6 +132,7 @@ export default function PortfolioV2() {
      ]
 
      return (
+
           <div className="min-h-screen bg-gray-50 dark:bg-[#0f172a] text-gray-900 dark:text-gray-100 font-sans transition-colors duration-300">
                {/* Header */}
                <header className="fixed top-0 left-0 right-0 z-50 bg-white/80 dark:bg-[#0f172a]/80 backdrop-blur-md border-b border-gray-200 dark:border-gray-800">
@@ -629,6 +630,10 @@ export default function PortfolioV2() {
                          </div>
                     </section>
                </main>
+
+               {/* ElevenLabs ConvAI Widget */}
+               <elevenlabs-convai agent-id="agent_6601k9atxe1aec5t0gf0d2ay6txm"></elevenlabs-convai>
+               <script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async type="text/javascript"></script>
 
                {/* Footer */}
                <footer className="py-8 border-t border-gray-200 dark:border-gray-800">

@@ -84,6 +84,14 @@ export default function PortfolioV2() {
                github: "https://github.com/EricCordobaDev/ProyectoFinalDaw2",
                demo: "https://gamelive.somontanosocial.com/",
           },
+           {
+               title: "Fashion AI",
+               description: "Es una herramienta que utiliza inteligencia artificial para generar imágenes fotorrealistas de alta calidad para tiendas de moda. Permite a los usuarios crear contenido profesional subiendo una foto de un modelo o maniquí y una foto de la prenda de ropa, para luego generar las imágenes combinadas.",
+               technologies: ["Next.js", "Tailwind CSS", "React", "TypeScript", "AI SDK"," Supabase"],
+               image: "/FashionAI.png",          
+               demo: "https://fashion-ai-nu-neon.vercel.app/",
+          },
+          
           {
                title: "Web de Sonam centro medico estetico ",
                description: "Desarrollo de chatbots inteligentes durante las prácticas en Somontano Social, implementando IA para automatizar respuestas.",
@@ -127,8 +135,12 @@ export default function PortfolioV2() {
                institution: "Big school",
                description: "Curso intensivo sobre integración de IA en flujos de trabajo y automatización.",
           },
-
-
+           {
+               period: "2025",
+               title: "Curso de Big Data y Análitica Avanzada",
+               institution: "ADAMS Formación Zaragoza",
+               description: "Curso sobre análisis de grandes volúmenes de datos y técnicas avanzadas de analítica.",
+          }
      ]
 
      return (
